@@ -1,4 +1,4 @@
 # My Adobo
 Suka
 Toyo
-Manok
+Chicken
