@@ -2,3 +2,4 @@
 sabaw
 tubig
 laman
+gatas
